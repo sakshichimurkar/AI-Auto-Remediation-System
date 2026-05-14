@@ -1,0 +1,31 @@
+# Create .gitignore file
+cat > .gitignore << 'EOF'
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+*.tmp
+
+# Testing
+.pytest_cache/
+.coverage
+EOF
